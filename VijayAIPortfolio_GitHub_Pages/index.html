@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vijay Jannu — Senior QA Engineer, automation specialist and applied AI practitioner based in Toronto, Canada. Explore selected engineering projects and research interests.">
+  <meta name="theme-color" content="#101a29">
+  <title>Vijay Jannu | AI &amp; QA Engineering Portfolio</title>
+  <link rel="icon" href="./assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="nav-shell">
+    <a class="brand" href="#top" aria-label="Vijay Jannu home"><span class="brand-monogram">VJ<span>.</span></span><span class="brand-name">Vijay Jannu</span></a>
+    <button class="mobile-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation"><span></span><span></span><span></span></button>
+    <nav class="navigation" id="navigation" aria-label="Main navigation">
+      <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      <a class="nav-resume" href="./assets/Vijay_Jannu_Resume.pdf" download>Résumé</a>
+    </nav>
+    <button id="theme-toggle" class="theme-button" type="button" aria-label="Switch to light theme" title="Switch theme"><span id="theme-symbol" aria-hidden="true">☀</span></button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero container">
+    <div class="hero-copy">
+      <div class="location"><span class="location-dot"></span> Toronto, Ontario, Canada</div>
+      <h1>Vijay<br>Jannu<span class="accent">.</span></h1>
+      <p class="hero-title">Senior QA Engineer <span>&amp;</span><br>Applied AI Practitioner</p>
+      <p class="hero-description">Bringing rigorous software testing, automation and hands-on machine learning coursework together to build reliable, intelligent systems.</p>
+      <div class="actions">
+        <a class="button primary" href="#projects">Explore my work</a>
+        <a class="button secondary" href="./assets/Vijay_Jannu_Resume.pdf" download>Download résumé</a>
+      </div>
+      <div class="hero-socials"><a href="https://github.com/vjannu55" target="_blank" rel="noopener noreferrer">GitHub</a><span></span><a href="https://linkedin.com/in/vijay-j-94222413a/" target="_blank" rel="noopener noreferrer">LinkedIn</a><span></span><a href="mailto:vijay.automationminds@gmail.com">Email</a></div>
+    </div>
+    <div class="hero-visual">
+      <figure class="hero-photo">
+        <img src="./assets/ai-robotics-hero.png" alt="Illustrative research rover in an AI robotics laboratory" width="1000" height="800">
+        <figcaption>Concept illustration · AI &amp; autonomous systems</figcaption>
+      </figure>
+      <div class="visual-caption">
+        <div><span class="micro-label">FEATURED COLLEGE PROJECT</span><strong>Autonomous Service Robot</strong></div>
+        <span class="visual-caption-tech">ROS 2<br>Python</span>
+      </div>
+    </div>
+  </section>
+  <section class="metrics container" aria-label="Career highlights">
+    <div><strong>7+</strong><span>Years of Canadian<br>QA experience</span></div>
+    <div><strong>2</strong><span>Major enterprise clients<br>Bell Canada &amp; Scotiabank</span></div>
+    <div><strong>MCS</strong><span>Computer Science<br>Canadian WES equivalency</span></div>
+    <div><strong>AI</strong><span>Centennial College<br>Applied AI coursework</span></div>
+  </section>
+  <section class="section container" id="projects">
+    <div class="section-heading">
+      <div><span class="eyebrow">Selected work</span><h2>From reliable software<br>to intelligent systems.</h2></div>
+      <p>Explore completed AI, machine learning, mobile development and enterprise quality engineering projects.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" class="filter active" data-filter="all" aria-pressed="true">All work</button>
+      <button type="button" class="filter" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
+      <button type="button" class="filter" data-filter="qa" aria-pressed="false">Quality engineering</button>
+      <button type="button" class="filter" data-filter="mobile" aria-pressed="false">Mobile development</button>
+    </div>
+    <p class="filter-status visually-hidden" role="status" aria-live="polite" id="filter-status">Showing all projects</p>
+    <div class="project-grid" id="project-grid">
+      <article class="project featured" data-category="ai">
+        <div class="project-body">
+          <div class="project-meta"><span class="project-status completed">Completed academic</span><span>Centennial College</span></div>
+          <h3>LLM Agent for an Autonomous Service Robot</h3>
+          <p>Integrated Mistral AI and LangChain with Python and ROS 2 to coordinate simulated service-robot tasks in Gazebo and Nav2.</p>
+          <div class="project-outcome"><span>KEY CONTRIBUTION</span><p>Implemented order intake, navigation, delivery and return missions; resolved a navigation freeze using a multi-threaded executor and reentrant callback groups.</p></div>
+          <div class="tags"><span>Python</span><span>Mistral AI</span><span>LangChain</span><span>ROS 2</span><span>Gazebo / Nav2</span></div>
+        </div>
+        <div class="project-pipeline" aria-label="Conceptual flow of the robot project">
+          <div class="pipeline-title">Mission workflow</div>
+          <div class="pipeline-node"><i>01</i><div><b>Order intake</b><small>LLM + LangChain</small></div></div>
+          <div class="pipeline-line"></div>
+          <div class="pipeline-node"><i>02</i><div><b>Task coordination</b><small>ROS 2 · Python</small></div></div>
+          <div class="pipeline-line"></div>
+          <div class="pipeline-node"><i>03</i><div><b>Navigate &amp; deliver</b><small>Gazebo · Nav2</small></div></div>
+          <div class="pipeline-line"></div>
+          <div class="pipeline-node finish"><i>✓</i><div><b>Return mission</b><small>End-to-end simulation</small></div></div>
+        </div>
+      </article>
+      <article class="project" data-category="ai">
+        <div class="project-meta"><span class="project-status completed">Completed academic</span><span>Centennial College</span></div>
+        <h3>Cardiometabolic Risk Prediction</h3>
+        <p>Completed an academic machine learning project focused on predicting cardiometabolic risk in a healthcare analytics context.</p>
+        <div class="tags"><span>Machine learning</span><span>Healthcare analytics</span><span>Risk prediction</span></div>
+      </article>
+      <article class="project" data-category="ai">
+        <div class="project-meta"><span class="project-status completed">Completed academic</span><span>Centennial College</span></div>
+        <h3>Supervised Machine Learning</h3>
+        <p>Completed an end-to-end supervised ML project exploring classification and regression methods, including SVM, k-NN, tree-based models and ensembles.</p>
+        <div class="tags"><span>Python</span><span>Model evaluation</span><span>Cross-validation</span></div>
+        <details><summary>Project details</summary><p>Studied model fit and the trade-offs between underfitting and overfitting, using cross-validation as an evaluation method.</p></details>
+      </article>
+      <article class="project" data-category="ai">
+        <div class="project-meta"><span class="project-status completed">Completed academic</span><span>Centennial College</span></div>
+        <h3>Neural Networks &amp; MLOps</h3>
+        <p>Designed, trained and evaluated Keras and TensorFlow models for image recognition, natural language processing and generative AI coursework.</p>
+        <div class="tags"><span>TensorFlow</span><span>Keras</span><span>TFX</span><span>Airflow</span></div>
+        <details><summary>Project details</summary><p>Studied CNNs, ViTs, recurrent networks, Transformers and attention; practised model reliability, fairness, explainability, monitoring and versioning using TFX, Airflow and TFMA.</p></details>
+      </article>
+      <article class="project" data-category="ai">
+        <div class="project-meta"><span class="project-status completed">Completed academic</span><span>Centennial College</span></div>
+        <h3>Application Database Backend</h3>
+        <p>Developed a business application database backend and practised query design, access controls, document modelling, embeddings and similarity search.</p>
+        <div class="tags"><span>Oracle PL/SQL</span><span>MongoDB</span><span>SQL</span><span>Vector search</span></div>
+        <details><summary>Project details</summary><p>Worked with relational and document data models, aggregation and database programming to support structured application workflows.</p></details>
+      </article>
+      <article class="project" data-category="qa">
+        <div class="project-meta"><span class="project-status professional">Professional experience</span><span>Synergy Tech</span></div>
+        <h3>Reusable Test Automation Framework</h3>
+        <p>Developed and documented a reusable Java and Selenium WebDriver solution for repeatable tests across application modules.</p>
+        <div class="tags"><span>Java</span><span>Selenium</span><span>TestNG</span><span>Page Object Model</span></div>
+        <details><summary>Project details</summary><p>Used Page Factory and structured test scenarios; investigated integration and regression failures, debugged scripts and reported defects with supporting evidence.</p></details>
+      </article>
+      <article class="project" data-category="qa">
+        <div class="project-meta"><span class="project-status professional">Professional experience</span><span>Bell Canada &amp; Scotiabank</span></div>
+        <h3>Enterprise Software Quality &amp; Release Validation</h3>
+        <p>Tested mobile applications, APIs and databases across QA, staging and production environments, supporting reliable releases and clear defect resolution.</p>
+        <div class="tags"><span>API Testing</span><span>Android / iOS</span><span>Regression</span><span>Jira</span></div>
+        <details><summary>Project details</summary><p>Captured reproducible failure evidence and logs, coordinated with engineers and product owners, verified fixes and communicated release readiness.</p></details>
+      </article>
+      <article class="project" data-category="mobile">
+        <div class="project-meta"><span class="project-status completed">Completed academic</span><span>Centennial College</span></div>
+        <h3>Clinical Management Mobile App</h3>
+        <p>Built a Flutter healthcare management mobile application with database integration, REST APIs and user authentication for patient-data workflows.</p>
+        <div class="tags"><span>Flutter</span><span>REST APIs</span><span>Mobile development</span></div>
+        <details><summary>Project details</summary><p>Previously featured in my software developer portfolio. This was a mobile application development project, not a clinical AI model or a validated clinical product.</p></details>
+      </article>
+      <article class="project" data-category="mobile">
+        <div class="project-meta"><span class="project-status completed">Completed academic</span><span>Centennial College</span></div>
+        <h3>Weather Mobile Application</h3>
+        <p>Developed a mobile app using Swift with real-time weather data retrieval and an intuitive user interface.</p>
+        <div class="tags"><span>Swift</span><span>API integration</span><span>iOS</span></div>
+        <details><summary>Project details</summary><p>Previously featured in my software developer portfolio as part of mobile application development coursework.</p></details>
+      </article>
+    </div>
+  </section>
+  <section class="section experience-section" id="experience">
+    <div class="container">
+      <div class="section-heading">
+        <div><span class="eyebrow">Professional experience</span><h2>Engineering quality<br>at enterprise scale.</h2></div>
+        <p>Canadian enterprise experience across telecom, media, financial services and software automation.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-date"><span>Nov 2022 — Present</span><span class="current">Current role</span></div>
+          <div class="timeline-content"><div class="company-name">TECH MAHINDRA · BELL CANADA</div><h3>Senior Test Engineer</h3><p class="location-text">Toronto, Ontario</p><ul><li>Investigate Android and iOS application failures for the TSN Sports app; capture device, application and network logs and isolate root causes.</li><li>Validate functional, regression, usability and release behaviour across QA, staging and production environments.</li><li>Document reproducible defects, verify fixes and collaborate with engineers and stakeholders on release readiness.</li></ul></div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-date"><span>Jun 2021 — Nov 2022</span></div>
+          <div class="timeline-content"><div class="company-name">TECH MAHINDRA · SCOTIABANK</div><h3>Senior Test Engineer</h3><p class="location-text">Toronto, Ontario</p><ul><li>Executed API, UI, database, system and regression testing for banking releases, including formal QA sign-off.</li><li>Led defect triage, assessed severity and maintained traceability between requirements, tests and release decisions.</li><li>Managed test data across environments and partnered with product owners, engineers and business teams.</li></ul></div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-date"><span>May 2019 — Jun 2021</span></div>
+          <div class="timeline-content"><div class="company-name">SYNERGY TECH</div><h3>Senior Automation Tester</h3><p class="location-text">Toronto, Ontario</p><ul><li>Developed and documented a reusable Java/Selenium framework with Page Object Model, Page Factory and TestNG.</li><li>Analyzed integration and regression failures, debugged scripts and reported issues with evidence.</li><li>Converted requirements into test scenarios and data; executed approximately 70% manual and 30% automated tests.</li></ul></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section container" id="skills">
+    <div class="section-heading">
+      <div><span class="eyebrow">Technical toolkit</span><h2>Skills across the<br>engineering lifecycle.</h2></div>
+      <p>Professional QA and automation experience, combined with academic practice in model development and agentic AI.</p>
+    </div>
+    <div class="skill-grid">
+      <article class="skill"><span class="skill-context">Academic</span><h3>Machine Learning</h3><div class="tags"><span>Python</span><span>TensorFlow</span><span>Keras</span><span>Cross-validation</span><span>Model evaluation</span><span>Neural networks</span></div></article>
+      <article class="skill"><span class="skill-context">Academic</span><h3>LLMs &amp; Agentic AI</h3><div class="tags"><span>Mistral AI</span><span>LangChain</span><span>RAG</span><span>LangGraph</span><span>CrewAI</span><span>Streamlit</span></div></article>
+      <article class="skill"><span class="skill-context">Professional</span><h3>Software Automation</h3><div class="tags"><span>Java</span><span>Selenium</span><span>TestNG</span><span>Cucumber</span><span>Jenkins CI</span><span>Git</span><span>GitHub</span><span>Bitbucket</span></div></article>
+      <article class="skill"><span class="skill-context">Professional &amp; academic</span><h3>APIs &amp; Data</h3><div class="tags"><span>REST APIs</span><span>Postman</span><span>REST Assured</span><span>SQL</span><span>MySQL</span><span>Oracle PL/SQL</span><span>MongoDB</span><span>Vector search</span></div></article>
+      <article class="skill"><span class="skill-context">Professional</span><h3>Quality Engineering</h3><div class="tags"><span>Regression testing</span><span>Root-cause analysis</span><span>Defect triage</span><span>Release validation</span><span>Jira</span><span>Agile / Scrum</span></div></article>
+      <article class="skill"><span class="skill-context">Academic</span><h3>MLOps &amp; Reliability</h3><div class="tags"><span>TFX</span><span>TFMA</span><span>Airflow</span><span>Model versioning</span><span>Fairness &amp; robustness</span><span>Explainability</span></div></article>
+    </div>
+  </section>
+  <section class="section education-section" id="education">
+    <div class="container">
+      <div class="section-heading"><div><span class="eyebrow">Education &amp; certifications</span><h2>Learning that builds<br>on experience.</h2></div></div>
+      <div class="education-grid">
+        <div>
+          <article class="education-item"><h3>Master of Information Technology</h3><p>University of New England, Sydney, Australia</p><span class="degree-note">WES equivalency: Canadian Master of Computer Science</span></article>
+          <article class="education-item"><h3>Software Engineering Technology – Artificial Intelligence</h3><p>Centennial College, Scarborough, Ontario</p></article>
+          <article class="education-item"><h3>Mobile Application Development</h3><p>Centennial College, Scarborough, Ontario</p></article>
+          <article class="education-item"><h3>Project Management</h3><p>Centennial College, Scarborough, Ontario</p></article>
+          <article class="education-item"><h3>Bachelor of Computer Applications</h3><p>Osmania University, Hyderabad, India</p><span class="degree-note">WES equivalency: Four-year Canadian bachelor’s degree in Computer Science</span></article>
+        </div>
+        <aside class="certifications"><h3>Professional certifications</h3><ul><li><span class="issuer">Vskills</span><strong>Certified Selenium Professional</strong></li><li><span class="issuer">UFT · v14.5</span><strong>Certified UFT Automation Functional Testing Professional</strong></li><li><span class="issuer">IBM · v5.1</span><strong>Certified Specialist: FileNet Enterprise Content Management</strong></li><li><span class="issuer">IBM · v5.1</span><strong>Certified: Business Process Management</strong></li></ul></aside>
+      </div>
+    </div>
+  </section>
+  <section class="contact-section container" id="contact">
+    <div><span class="eyebrow">Get in touch</span><h2>Let's talk about<br>reliable AI &amp; software.</h2><p>I'm interested in quality engineering, AI engineering, automation and applied machine learning opportunities in Canada.</p><p class="location-text">Based in Toronto, Ontario · Canadian work authorization</p></div>
+    <div class="contact-actions">
+      <a class="button primary" href="mailto:vijay.automationminds@gmail.com">Email me</a>
+      <button class="button secondary" type="button" id="copy-email">Copy email address</button>
+      <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+      <div class="contact-links"><a href="https://linkedin.com/in/vijay-j-94222413a/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/vjannu55" target="_blank" rel="noopener noreferrer">GitHub</a><a href="./assets/Vijay_Jannu_Resume.pdf" download>Résumé (PDF)</a></div>
+      <p class="email-text">vijay.automationminds@gmail.com</p>
+    </div>
+  </section>
+</main>
+<footer class="footer container"><span>© 2026 Vijay Jannu</span><a href="#top">Back to top</a></footer>
+</body>
+</html>
